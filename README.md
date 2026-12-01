@@ -5,7 +5,7 @@
 [![Update Version](https://github.com/kreier/statistics-diary/actions/workflows/update.yml/badge.svg)](https://github.com/kreier/statistics-diary/actions/workflows/update.yml)
 
 <!-- START:version -->
-Version: v2026.11.01.67
+Version: v2026.12.01.68
 <!-- END:version -->
 
 `statistics-diary` is a personal data collection and analysis project for bringing together material from multiple sources, extracting content and metadata, and generating statistics and other analytical views.

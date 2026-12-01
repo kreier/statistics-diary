@@ -287,14 +287,14 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-11T18:56:59Z",
+    "updatedAt": "2026-11-11T08:38:15Z",
     "stargazerCount": 13,
     "primaryLanguage": {
       "name": "C++"
     },
     "languages": [
       {
-        "size": 35891,
+        "size": 159509,
         "node": {
           "name": "C++"
         }
@@ -802,8 +802,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-02T11:49:15Z",
-    "stargazerCount": 61,
+    "updatedAt": "2026-11-17T03:59:39Z",
+    "stargazerCount": 62,
     "primaryLanguage": {
       "name": "C"
     },
@@ -1466,7 +1466,7 @@
         }
       },
       {
-        "size": 51829,
+        "size": 76134,
         "node": {
           "name": "C++"
         }
@@ -1641,11 +1641,11 @@
     "name": "ssis.bit",
     "description": "AIO solution for SSIS students",
     "url": "https://github.com/ssisbit/ssis.bit",
-    "homepageUrl": null,
+    "homepageUrl": "https://ssisbit.github.io/ssis.bit/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2022-06-05T20:30:06Z",
+    "updatedAt": "2026-11-04T02:17:23Z",
     "stargazerCount": 3,
     "primaryLanguage": {
       "name": "Python"
@@ -3640,8 +3640,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-01T03:54:17Z",
-    "stargazerCount": 11,
+    "updatedAt": "2026-11-30T15:06:06Z",
+    "stargazerCount": 12,
     "primaryLanguage": {
       "name": "Python"
     },
@@ -3653,7 +3653,7 @@
         }
       },
       {
-        "size": 1340386,
+        "size": 1362015,
         "node": {
           "name": "Python"
         }
@@ -4176,7 +4176,7 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-03T04:45:48Z",
+    "updatedAt": "2026-11-06T05:53:16Z",
     "stargazerCount": 7,
     "primaryLanguage": {
       "name": "Python"
@@ -4690,8 +4690,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-13T18:58:54Z",
-    "stargazerCount": 44,
+    "updatedAt": "2026-11-11T22:40:23Z",
+    "stargazerCount": 46,
     "primaryLanguage": {
       "name": "C++"
     },
@@ -4808,8 +4808,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-06-16T16:38:16Z",
-    "stargazerCount": 2,
+    "updatedAt": "2026-11-25T16:15:50Z",
+    "stargazerCount": 3,
     "primaryLanguage": {
       "name": "C++"
     },
@@ -4953,7 +4953,7 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-03T04:46:07Z",
+    "updatedAt": "2026-11-01T23:37:12Z",
     "stargazerCount": 8,
     "primaryLanguage": {
       "name": "Python"
@@ -5076,8 +5076,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-27T16:43:02Z",
-    "stargazerCount": 35,
+    "updatedAt": "2026-11-10T15:58:01Z",
+    "stargazerCount": 37,
     "primaryLanguage": {
       "name": "Cuda"
     },
@@ -5146,8 +5146,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-05-19T03:37:04Z",
-    "stargazerCount": 8,
+    "updatedAt": "2026-11-09T17:44:50Z",
+    "stargazerCount": 9,
     "primaryLanguage": {
       "name": "Shell"
     },
@@ -5310,7 +5310,7 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-22T05:00:29Z",
+    "updatedAt": "2026-11-09T09:44:14Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Python"
@@ -5323,7 +5323,7 @@
         }
       },
       {
-        "size": 14022,
+        "size": 13509,
         "node": {
           "name": "C++"
         }
@@ -5457,11 +5457,11 @@
     "name": "aisvn-solarpower",
     "description": "Collect data from solar panel and wind generator at AISVN",
     "url": "https://github.com/kreier/aisvn-solarpower",
-    "homepageUrl": "https://aisvn-data.github.io/solarpower/",
+    "homepageUrl": "https://kreier.github.io/aisvn-solarpower/",
     "isArchived": false,
     "isFork": true,
     "isPrivate": false,
-    "updatedAt": "2025-10-10T05:04:02Z",
+    "updatedAt": "2026-11-16T13:06:22Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "C++"
@@ -5673,7 +5673,7 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-01T04:27:37Z",
+    "updatedAt": "2026-11-01T04:41:20Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Python"
@@ -6020,7 +6020,7 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-09-24T23:11:32Z",
+    "updatedAt": "2026-11-01T23:32:43Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "TypeScript"
@@ -6701,38 +6701,38 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-31T09:31:59Z",
+    "updatedAt": "2026-11-12T11:57:51Z",
     "stargazerCount": 6,
     "primaryLanguage": {
       "name": "JavaScript"
     },
     "languages": [
       {
-        "size": 320,
+        "size": 652,
         "node": {
           "name": "HTML"
         }
       },
       {
-        "size": 4296,
+        "size": 10166,
         "node": {
           "name": "CSS"
         }
       },
       {
-        "size": 7831,
+        "size": 21925,
         "node": {
           "name": "JavaScript"
         }
       },
       {
-        "size": 2170,
+        "size": 14076,
         "node": {
           "name": "Python"
         }
       },
       {
-        "size": 550,
+        "size": 544,
         "node": {
           "name": "Dockerfile"
         }
@@ -6905,10 +6905,31 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-09-25T14:14:13Z",
+    "updatedAt": "2026-11-17T23:51:47Z",
     "stargazerCount": 2,
-    "primaryLanguage": null,
-    "languages": [],
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "languages": [
+      {
+        "size": 114030,
+        "node": {
+          "name": "C++"
+        }
+      },
+      {
+        "size": 222394,
+        "node": {
+          "name": "TypeScript"
+        }
+      },
+      {
+        "size": 8840,
+        "node": {
+          "name": "Shell"
+        }
+      }
+    ],
     "repositoryTopics": []
   },
   {
@@ -7160,14 +7181,14 @@
     "isArchived": false,
     "isFork": true,
     "isPrivate": false,
-    "updatedAt": "2026-10-29T15:58:41Z",
-    "stargazerCount": 9,
+    "updatedAt": "2026-11-11T09:12:31Z",
+    "stargazerCount": 12,
     "primaryLanguage": {
       "name": "Python"
     },
     "languages": [
       {
-        "size": 73158,
+        "size": 87828,
         "node": {
           "name": "Python"
         }
@@ -7247,7 +7268,7 @@
     "isArchived": false,
     "isFork": true,
     "isPrivate": false,
-    "updatedAt": "2026-10-12T17:32:43Z",
+    "updatedAt": "2026-11-24T21:57:31Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Kotlin"
@@ -7288,7 +7309,7 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-26T07:37:23Z",
+    "updatedAt": "2026-11-11T08:55:29Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "JavaScript"
@@ -7301,7 +7322,7 @@
         }
       },
       {
-        "size": 118513,
+        "size": 120919,
         "node": {
           "name": "JavaScript"
         }
@@ -7499,6 +7520,495 @@
         "size": 1932,
         "node": {
           "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "freetrans",
+    "description": "Free, open translation across multiple languages and providers. No API keys, no sign-up, no costs.",
+    "url": "https://github.com/kreier/freetrans",
+    "homepageUrl": "https://pypi.org/project/freetrans-py/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-05T06:03:33Z",
+    "stargazerCount": 2,
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 93502,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
+    "repositoryTopics": [
+      {
+        "name": "baidu"
+      },
+      {
+        "name": "bing-translate"
+      },
+      {
+        "name": "free"
+      },
+      {
+        "name": "google-translate"
+      },
+      {
+        "name": "translation"
+      },
+      {
+        "name": "translato"
+      }
+    ]
+  },
+  {
+    "name": "todo",
+    "description": "Organize my life with all the things I need to do - and some calming statistics.",
+    "url": "https://github.com/kreier/todo",
+    "homepageUrl": "https://kreier.github.io/todo/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-12T11:25:49Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "languages": [
+      {
+        "size": 25521,
+        "node": {
+          "name": "CSS"
+        }
+      },
+      {
+        "size": 39142,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 94286,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 10394,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "esp32-wifiquality",
+    "description": "Monitoring and documenting the wifi quality on several locations with an ESP32.",
+    "url": "https://github.com/kreier/esp32-wifiquality",
+    "homepageUrl": "https://kreier.github.io/esp32-wifiquality/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-27T16:15:59Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Mojo"
+    },
+    "languages": [
+      {
+        "size": 621,
+        "node": {
+          "name": "Mojo"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "T18",
+    "description": "Software for the TTGO T18 3.0 20190410, also known as T-Energy.",
+    "url": "https://github.com/kreier/T18",
+    "homepageUrl": "https://kreier.github.io/T18/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-17T13:57:13Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "languages": [
+      {
+        "size": 179596,
+        "node": {
+          "name": "C++"
+        }
+      },
+      {
+        "size": 323800,
+        "node": {
+          "name": "TypeScript"
+        }
+      },
+      {
+        "size": 1835,
+        "node": {
+          "name": "JavaScript"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "wifi",
+    "description": "Document the wifi situation on-site with a deployed ESP32 to a cloudflare and Github website.",
+    "url": "https://github.com/kreier/wifi",
+    "homepageUrl": "https://kreier.github.io/wifi/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-15T05:34:54Z",
+    "stargazerCount": 1,
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "languages": [
+      {
+        "size": 181580,
+        "node": {
+          "name": "C++"
+        }
+      },
+      {
+        "size": 496469,
+        "node": {
+          "name": "TypeScript"
+        }
+      },
+      {
+        "size": 1835,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 6574,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "esp32-c5",
+    "description": "Projects with the dual-band 2.4G and 5G Wifi6 board single core RISC-V ESP32-C5",
+    "url": "https://github.com/kreier/esp32-c5",
+    "homepageUrl": "https://kreier.github.io/esp32-c5/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-27T16:42:44Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "C++"
+    },
+    "languages": [
+      {
+        "size": 638,
+        "node": {
+          "name": "C++"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "esp32-powerconsumption",
+    "description": "Measure and document the power consumption of various ESP32 boards.",
+    "url": "https://github.com/kreier/esp32-powerconsumption",
+    "homepageUrl": "https://kreier.github.io/esp32-powerconsumption/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-20T02:19:27Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "C++"
+    },
+    "languages": [
+      {
+        "size": 41142,
+        "node": {
+          "name": "C++"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "t-display-again",
+    "description": "Đủ loại ứng dụng cho chiếc T-Display của anh Phú.",
+    "url": "https://github.com/kreier/t-display-again",
+    "homepageUrl": "https://kreier.github.io/t-display-again/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-23T09:00:02Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "C"
+    },
+    "languages": [
+      {
+        "size": 16387,
+        "node": {
+          "name": "C++"
+        }
+      },
+      {
+        "size": 134129,
+        "node": {
+          "name": "C"
+        }
+      },
+      {
+        "size": 21261,
+        "node": {
+          "name": "HTML"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "t-display-1",
+    "description": "Tất cả những ứng dụng với t-display",
+    "url": "https://github.com/kreier/t-display-1",
+    "homepageUrl": "https://luciferlee2405.github.io/t-display/",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "updatedAt": "2026-11-23T10:36:47Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "C++"
+    },
+    "languages": [
+      {
+        "size": 1751,
+        "node": {
+          "name": "C++"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "ps3car",
+    "description": "Controlling a robot car with a PS3 Dualshock controller",
+    "url": "https://github.com/LuciferLee2405/ps3car",
+    "homepageUrl": "https://luciferlee2405.github.io/ps3car/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-23T13:41:52Z",
+    "stargazerCount": 1,
+    "primaryLanguage": {
+      "name": "C++"
+    },
+    "languages": [
+      {
+        "size": 26126,
+        "node": {
+          "name": "C++"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "ps3car",
+    "description": "Controlling a robot car with a PS3 Dualshock controller.",
+    "url": "https://github.com/kreier/ps3car",
+    "homepageUrl": "https://kreier.github.io/ps3car/",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "updatedAt": "2026-11-23T14:50:31Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "C++"
+    },
+    "languages": [
+      {
+        "size": 20105,
+        "node": {
+          "name": "C++"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "omnibot",
+    "description": "Software and description of my 3-wheeled omnidirectional robot project. Since 2020.",
+    "url": "https://github.com/kreier/omnibot",
+    "homepageUrl": "https://kreier.github.io/omnibot/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-25T16:23:56Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "C++"
+    },
+    "languages": [
+      {
+        "size": 22394,
+        "node": {
+          "name": "C++"
+        }
+      },
+      {
+        "size": 8500,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "nr3053",
+    "description": "Details about the Vietel SDMC NR3053 Wifi6 router and firmwares like KeeneticOS and OpenWRT.",
+    "url": "https://github.com/kreier/nr3053",
+    "homepageUrl": "https://kreier.github.io/nr3053/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-27T17:55:59Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "languages": [
+      {
+        "size": 11184,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 22359,
+        "node": {
+          "name": "CSS"
+        }
+      },
+      {
+        "size": 58045,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 160410,
+        "node": {
+          "name": "HTML"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "H3C_MAGIC_RT3000",
+    "description": "Updated firmware for the H3C Magic RT3000 HW-B from China Mobile to OpenWRT 21.02.7 QSDK 11.5",
+    "url": "https://github.com/kreier/H3C_MAGIC_RT3000",
+    "homepageUrl": "https://kreier.github.io/H3C_MAGIC_RT3000/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-27T14:52:25Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "languages": [
+      {
+        "size": 54403,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 11694,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 21030,
+        "node": {
+          "name": "CSS"
+        }
+      },
+      {
+        "size": 116748,
+        "node": {
+          "name": "HTML"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "julia-start",
+    "description": "First steps in Julia",
+    "url": "https://github.com/kreier/julia-start",
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-27T02:35:40Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Julia"
+    },
+    "languages": [
+      {
+        "size": 7143,
+        "node": {
+          "name": "Julia"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "mojo-start",
+    "description": "First programming steps in Mojo.",
+    "url": "https://github.com/kreier/mojo-start",
+    "homepageUrl": "https://kreier.github.io/mojo-start/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-11-27T06:19:38Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Mojo"
+    },
+    "languages": [
+      {
+        "size": 1645,
+        "node": {
+          "name": "Mojo"
         }
       }
     ],
