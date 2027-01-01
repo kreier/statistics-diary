@@ -36,6 +36,12 @@
         "node": {
           "name": "C++"
         }
+      },
+      {
+        "size": 164,
+        "node": {
+          "name": "METAFONT"
+        }
       }
     ],
     "repositoryTopics": [
@@ -248,9 +254,21 @@
     },
     "languages": [
       {
-        "size": 9677,
+        "size": 10832,
         "node": {
           "name": "C++"
+        }
+      },
+      {
+        "size": 2062,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 1272,
+        "node": {
+          "name": "SCSS"
         }
       }
     ],
@@ -260,11 +278,11 @@
     "name": "T80",
     "description": "Viet's robot with solar power",
     "url": "https://github.com/kreier/T80",
-    "homepageUrl": null,
-    "isArchived": false,
+    "homepageUrl": "https://kreier.github.io/T80/",
+    "isArchived": true,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2020-10-16T16:31:43Z",
+    "updatedAt": "2026-12-28T06:19:19Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "C++"
@@ -280,15 +298,15 @@
     "repositoryTopics": []
   },
   {
-    "name": "ESP32",
+    "name": "esp32",
     "description": "DEVKIT V1 projects, BLE, WiFi and Robotics.",
-    "url": "https://github.com/kreier/ESP32",
-    "homepageUrl": "https://kreier.github.io/ESP32/",
+    "url": "https://github.com/kreier/esp32",
+    "homepageUrl": "https://kreier.github.io/esp32/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-11T08:38:15Z",
-    "stargazerCount": 13,
+    "updatedAt": "2026-12-21T04:08:39Z",
+    "stargazerCount": 14,
     "primaryLanguage": {
       "name": "C++"
     },
@@ -303,6 +321,24 @@
         "size": 10286,
         "node": {
           "name": "Python"
+        }
+      },
+      {
+        "size": 18797,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 71411,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 16259,
+        "node": {
+          "name": "CSS"
         }
       }
     ],
@@ -381,7 +417,7 @@
     },
     "languages": [
       {
-        "size": 29066,
+        "size": 28732,
         "node": {
           "name": "C++"
         }
@@ -393,18 +429,18 @@
     "name": "aqi",
     "description": "Measure the AQI at AISVN and publish the data",
     "url": "https://github.com/kreier/aqi",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/aqi/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2021-04-16T07:30:37Z",
+    "updatedAt": "2026-12-28T07:19:05Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "C++"
     },
     "languages": [
       {
-        "size": 23101,
+        "size": 23092,
         "node": {
           "name": "C++"
         }
@@ -416,7 +452,7 @@
         }
       },
       {
-        "size": 13976,
+        "size": 13980,
         "node": {
           "name": "Jupyter Notebook"
         }
@@ -432,7 +468,7 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-09-30T05:07:16Z",
+    "updatedAt": "2026-12-28T06:30:38Z",
     "stargazerCount": 1,
     "primaryLanguage": {
       "name": "C++"
@@ -445,7 +481,7 @@
         }
       },
       {
-        "size": 10451,
+        "size": 13077,
         "node": {
           "name": "C++"
         }
@@ -480,11 +516,11 @@
     "name": "remote",
     "description": "Use a browser and BLE as a remote for your robot.",
     "url": "https://github.com/kreier/remote",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/remote/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2023-10-24T18:31:29Z",
+    "updatedAt": "2026-12-28T15:22:42Z",
     "stargazerCount": 1,
     "primaryLanguage": {
       "name": "JavaScript"
@@ -574,7 +610,7 @@
     },
     "languages": [
       {
-        "size": 93099,
+        "size": 93660,
         "node": {
           "name": "C++"
         }
@@ -634,15 +670,15 @@
         }
       },
       {
-        "size": 45632,
-        "node": {
-          "name": "Mathematica"
-        }
-      },
-      {
         "size": 3733,
         "node": {
           "name": "Python"
+        }
+      },
+      {
+        "size": 45632,
+        "node": {
+          "name": "Wolfram Language"
         }
       }
     ],
@@ -663,13 +699,13 @@
     },
     "languages": [
       {
-        "size": 45122,
+        "size": 38179,
         "node": {
           "name": "Python"
         }
       },
       {
-        "size": 11533,
+        "size": 10454,
         "node": {
           "name": "C++"
         }
@@ -1044,18 +1080,18 @@
     "name": "actuator",
     "description": "robot actuator module",
     "url": "https://github.com/kreier/actuator",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/actuator/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2024-07-02T15:22:19Z",
-    "stargazerCount": 7,
+    "updatedAt": "2026-12-21T06:20:36Z",
+    "stargazerCount": 8,
     "primaryLanguage": {
       "name": "Jupyter Notebook"
     },
     "languages": [
       {
-        "size": 2347,
+        "size": 4942,
         "node": {
           "name": "Jupyter Notebook"
         }
@@ -1201,25 +1237,25 @@
     },
     "languages": [
       {
-        "size": 1023,
+        "size": 1447,
         "node": {
           "name": "Shell"
         }
       },
       {
-        "size": 19624,
+        "size": 64017,
         "node": {
           "name": "JavaScript"
         }
       },
       {
-        "size": 8994,
+        "size": 32763,
         "node": {
           "name": "HTML"
         }
       },
       {
-        "size": 1780,
+        "size": 9074,
         "node": {
           "name": "CSS"
         }
@@ -1490,18 +1526,18 @@
     "name": "T410",
     "description": "Project with Raspberry Pi 1B",
     "url": "https://github.com/kreier/T410",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/T410/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2025-04-02T21:17:42Z",
+    "updatedAt": "2026-12-27T09:08:52Z",
     "stargazerCount": 1,
     "primaryLanguage": {
       "name": "Python"
     },
     "languages": [
       {
-        "size": 433,
+        "size": 3810,
         "node": {
           "name": "Python"
         }
@@ -1563,7 +1599,7 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2025-03-06T20:35:01Z",
+    "updatedAt": "2026-12-23T09:46:47Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Python"
@@ -1664,28 +1700,70 @@
     "name": "floatwheel",
     "description": "DIY project similar to floatwheel and onewheel",
     "url": "https://github.com/kreier/floatwheel",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/floatwheel/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2022-01-13T15:34:21Z",
+    "updatedAt": "2026-12-23T11:40:15Z",
     "stargazerCount": 0,
-    "primaryLanguage": null,
-    "languages": [],
+    "primaryLanguage": {
+      "name": "C++"
+    },
+    "languages": [
+      {
+        "size": 11295,
+        "node": {
+          "name": "C++"
+        }
+      },
+      {
+        "size": 3061,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
     "repositoryTopics": []
   },
   {
     "name": "rc",
     "description": "Remote controlled objects like quadrocopter, rover and robot arms",
     "url": "https://github.com/kreier/rc",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/rc/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2022-01-24T15:13:04Z",
+    "updatedAt": "2026-12-23T10:04:19Z",
     "stargazerCount": 0,
-    "primaryLanguage": null,
-    "languages": [],
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 1984,
+        "node": {
+          "name": "C++"
+        }
+      },
+      {
+        "size": 1822,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 4249,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 1898,
+        "node": {
+          "name": "Rust"
+        }
+      }
+    ],
     "repositoryTopics": []
   },
   {
@@ -1957,13 +2035,13 @@
     },
     "languages": [
       {
-        "size": 2341,
+        "size": 1224,
         "node": {
           "name": "Shell"
         }
       },
       {
-        "size": 604016,
+        "size": 678163,
         "node": {
           "name": "Kotlin"
         }
@@ -2027,18 +2105,18 @@
     "name": "app1",
     "description": "Documentation of 2021-2022 at SSIS",
     "url": "https://github.com/kreier/app1",
-    "homepageUrl": null,
-    "isArchived": false,
+    "homepageUrl": "https://kreier.github.io/app1/",
+    "isArchived": true,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2022-05-24T00:19:32Z",
+    "updatedAt": "2026-12-28T07:04:20Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Jupyter Notebook"
     },
     "languages": [
       {
-        "size": 3412,
+        "size": 1962,
         "node": {
           "name": "Jupyter Notebook"
         }
@@ -2050,11 +2128,11 @@
     "name": "ls",
     "description": "Life Science at SSIS",
     "url": "https://github.com/kreier/ls",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/ls/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2022-06-14T03:17:57Z",
+    "updatedAt": "2026-12-27T17:49:27Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Jupyter Notebook"
@@ -2067,7 +2145,7 @@
         }
       },
       {
-        "size": 1209,
+        "size": 607,
         "node": {
           "name": "Python"
         }
@@ -2102,18 +2180,18 @@
     "name": "vex2022",
     "description": "The teams of 76209 at Saigon South on \"Tipping Point\"",
     "url": "https://github.com/kreier/vex2022",
-    "homepageUrl": null,
-    "isArchived": false,
+    "homepageUrl": "https://kreier.github.io/vex2022/",
+    "isArchived": true,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2022-05-30T04:12:36Z",
+    "updatedAt": "2026-12-28T06:09:46Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Python"
     },
     "languages": [
       {
-        "size": 7074,
+        "size": 7084,
         "node": {
           "name": "Python"
         }
@@ -3011,11 +3089,11 @@
     "name": "SwiftUI_Landmarks",
     "description": "Following the tutorial on SwiftUI",
     "url": "https://github.com/kreier/SwiftUI_Landmarks",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/SwiftUI_Landmarks/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2022-11-13T17:23:56Z",
+    "updatedAt": "2026-12-23T09:56:46Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Swift"
@@ -3237,7 +3315,7 @@
     },
     "languages": [
       {
-        "size": 376872,
+        "size": 363444,
         "node": {
           "name": "C++"
         }
@@ -3288,20 +3366,20 @@
   },
   {
     "name": "aa2023",
-    "description": "Some sniplets to fix code examples and artifacts.",
+    "description": "Some snippets to fix code examples and artifacts.",
     "url": "https://github.com/kreier/aa2023",
-    "homepageUrl": null,
-    "isArchived": false,
+    "homepageUrl": "https://kreier.github.io/aa2023/",
+    "isArchived": true,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2023-03-01T13:10:28Z",
+    "updatedAt": "2026-12-28T06:59:35Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Python"
     },
     "languages": [
       {
-        "size": 13114,
+        "size": 12783,
         "node": {
           "name": "Python"
         }
@@ -3430,18 +3508,18 @@
     "name": "t-picoc3",
     "description": "Toolset of programs and a UI for the T-PicoC3 running Circuitpython.",
     "url": "https://github.com/kreier/t-picoc3",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/t-picoc3/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2025-10-08T00:37:35Z",
+    "updatedAt": "2026-12-27T15:10:51Z",
     "stargazerCount": 6,
     "primaryLanguage": {
       "name": "Python"
     },
     "languages": [
       {
-        "size": 3219,
+        "size": 6306,
         "node": {
           "name": "Python"
         }
@@ -3640,8 +3718,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-30T15:06:06Z",
-    "stargazerCount": 12,
+    "updatedAt": "2026-12-24T15:54:48Z",
+    "stargazerCount": 13,
     "primaryLanguage": {
       "name": "Python"
     },
@@ -3653,7 +3731,7 @@
         }
       },
       {
-        "size": 1362015,
+        "size": 1378445,
         "node": {
           "name": "Python"
         }
@@ -3857,11 +3935,11 @@
     "name": "T-Display_S3",
     "description": "Support for CircuitPython, Applications and Sensors",
     "url": "https://github.com/kreier/T-Display_S3",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/T-Display_S3/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2023-12-29T16:04:03Z",
+    "updatedAt": "2026-12-23T09:59:03Z",
     "stargazerCount": 0,
     "primaryLanguage": null,
     "languages": [],
@@ -3929,12 +4007,12 @@
     "name": "AI-C3",
     "description": "Add support for the AI-C3 development board with ESP32-C3, Neopixel, serial USB-C and direct USB-C",
     "url": "https://github.com/kreier/AI-C3",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/AI-C3/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2025-10-17T12:23:47Z",
-    "stargazerCount": 2,
+    "updatedAt": "2026-12-27T03:25:28Z",
+    "stargazerCount": 1,
     "primaryLanguage": null,
     "languages": [],
     "repositoryTopics": []
@@ -3986,11 +4064,11 @@
     "name": "huidu_hd-wf4",
     "description": "Huidu HD-WF4 LED controller card with ESP32-S3",
     "url": "https://github.com/kreier/huidu_hd-wf4",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/huidu_hd-wf4/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-04-18T05:13:54Z",
+    "updatedAt": "2026-12-23T10:18:19Z",
     "stargazerCount": 6,
     "primaryLanguage": null,
     "languages": [],
@@ -4093,15 +4171,15 @@
         }
       },
       {
-        "size": 20,
-        "node": {
-          "name": "Hack"
-        }
-      },
-      {
         "size": 67,
         "node": {
           "name": "C++"
+        }
+      },
+      {
+        "size": 20,
+        "node": {
+          "name": "PHP"
         }
       }
     ],
@@ -4115,11 +4193,24 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2025-03-24T07:00:23Z",
+    "updatedAt": "2026-12-23T10:55:24Z",
     "stargazerCount": 0,
-    "primaryLanguage": null,
-    "languages": [],
-    "repositoryTopics": []
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 27910,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
+    "repositoryTopics": [
+      {
+        "name": "blender"
+      }
+    ]
   },
   {
     "name": "timeline",
@@ -4238,10 +4329,10 @@
     "description": "Testframework for Wificar24",
     "url": "https://github.com/kreier/Wificar23",
     "homepageUrl": "https://kreier.github.io/Wificar23/",
-    "isArchived": false,
+    "isArchived": true,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2024-11-22T05:29:32Z",
+    "updatedAt": "2026-12-28T06:19:17Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Kotlin"
@@ -4287,22 +4378,16 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-09-03T05:26:23Z",
+    "updatedAt": "2026-12-23T12:39:46Z",
     "stargazerCount": 0,
     "primaryLanguage": {
-      "name": "HTML"
+      "name": "Python"
     },
     "languages": [
       {
         "size": 33338,
         "node": {
           "name": "Python"
-        }
-      },
-      {
-        "size": 19540946,
-        "node": {
-          "name": "HTML"
         }
       }
     ],
@@ -4312,18 +4397,18 @@
     "name": "text-shaping",
     "description": "Test environment for rendering Asian fonts",
     "url": "https://github.com/kreier/text-shaping",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/text-shaping/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2024-06-11T03:55:56Z",
+    "updatedAt": "2026-12-27T15:13:28Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Python"
     },
     "languages": [
       {
-        "size": 5528,
+        "size": 22329,
         "node": {
           "name": "Python"
         }
@@ -4512,10 +4597,19 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2025-10-14T04:41:29Z",
+    "updatedAt": "2026-12-23T17:11:25Z",
     "stargazerCount": 0,
-    "primaryLanguage": null,
-    "languages": [],
+    "primaryLanguage": {
+      "name": "Mojo"
+    },
+    "languages": [
+      {
+        "size": 29681,
+        "node": {
+          "name": "Mojo"
+        }
+      }
+    ],
     "repositoryTopics": []
   },
   {
@@ -4526,10 +4620,10 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-09-11T18:29:52Z",
+    "updatedAt": "2026-12-26T17:54:18Z",
     "stargazerCount": 0,
     "primaryLanguage": {
-      "name": "Python"
+      "name": "TypeScript"
     },
     "languages": [
       {
@@ -4545,7 +4639,7 @@
         }
       },
       {
-        "size": 50307,
+        "size": 905735,
         "node": {
           "name": "Python"
         }
@@ -4557,15 +4651,27 @@
         }
       },
       {
-        "size": 5060,
+        "size": 11286,
         "node": {
           "name": "CSS"
         }
       },
       {
-        "size": 17548,
+        "size": 1027286,
         "node": {
           "name": "TypeScript"
+        }
+      },
+      {
+        "size": 1213,
+        "node": {
+          "name": "Dockerfile"
+        }
+      },
+      {
+        "size": 5157,
+        "node": {
+          "name": "Shell"
         }
       }
     ],
@@ -4655,8 +4761,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2025-05-09T13:18:29Z",
-    "stargazerCount": 0,
+    "updatedAt": "2026-12-21T16:55:33Z",
+    "stargazerCount": 1,
     "primaryLanguage": {
       "name": "Shell"
     },
@@ -4690,8 +4796,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-11T22:40:23Z",
-    "stargazerCount": 46,
+    "updatedAt": "2026-12-19T17:38:20Z",
+    "stargazerCount": 48,
     "primaryLanguage": {
       "name": "C++"
     },
@@ -4808,8 +4914,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-25T16:15:50Z",
-    "stargazerCount": 3,
+    "updatedAt": "2026-12-03T22:03:21Z",
+    "stargazerCount": 4,
     "primaryLanguage": {
       "name": "C++"
     },
@@ -5076,8 +5182,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-10T15:58:01Z",
-    "stargazerCount": 37,
+    "updatedAt": "2026-12-11T21:02:10Z",
+    "stargazerCount": 40,
     "primaryLanguage": {
       "name": "Cuda"
     },
@@ -5123,7 +5229,7 @@
     "isArchived": false,
     "isFork": true,
     "isPrivate": false,
-    "updatedAt": "2025-04-09T09:46:19Z",
+    "updatedAt": "2026-12-21T10:18:34Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Python"
@@ -5480,7 +5586,7 @@
         }
       },
       {
-        "size": 19256,
+        "size": 19578,
         "node": {
           "name": "C++"
         }
@@ -5585,11 +5691,11 @@
     "name": "notes",
     "description": "Second attempt on Obsidian",
     "url": "https://github.com/kreier/notes",
-    "homepageUrl": null,
+    "homepageUrl": "",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2025-10-21T05:28:19Z",
+    "updatedAt": "2026-12-21T08:55:36Z",
     "stargazerCount": 0,
     "primaryLanguage": null,
     "languages": [],
@@ -5616,7 +5722,7 @@
         }
       },
       {
-        "size": 452069,
+        "size": 452074,
         "node": {
           "name": "TypeScript"
         }
@@ -5855,7 +5961,7 @@
         }
       },
       {
-        "size": 2183,
+        "size": 2120,
         "node": {
           "name": "HTML"
         }
@@ -5901,10 +6007,10 @@
     "description": "Analyse the photoemission data from the Wesphoa AR65 at the Humboldt University to Berlin.",
     "url": "https://github.com/kreier/ar65view-svn",
     "homepageUrl": "https://kreier.github.io/ar65view-svn/",
-    "isArchived": false,
+    "isArchived": true,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-02-20T16:02:35Z",
+    "updatedAt": "2026-12-28T06:50:46Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Java"
@@ -5920,6 +6026,12 @@
         "size": 63141,
         "node": {
           "name": "Java"
+        }
+      },
+      {
+        "size": 85,
+        "node": {
+          "name": "METAFONT"
         }
       }
     ],
@@ -6061,7 +6173,7 @@
     "isArchived": false,
     "isFork": true,
     "isPrivate": false,
-    "updatedAt": "2026-03-09T14:56:38Z",
+    "updatedAt": "2026-12-27T17:26:12Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "HTML"
@@ -6249,13 +6361,7 @@
         }
       },
       {
-        "size": 1608,
-        "node": {
-          "name": "JavaScript"
-        }
-      },
-      {
-        "size": 34354,
+        "size": 35962,
         "node": {
           "name": "TypeScript"
         }
@@ -6290,14 +6396,35 @@
     "name": "S-26",
     "description": "Recreate the Accounts Sheet to automate the creation.",
     "url": "https://github.com/kreier/S-26",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/S-26/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-04-24T11:46:50Z",
+    "updatedAt": "2026-12-23T09:16:49Z",
     "stargazerCount": 0,
-    "primaryLanguage": null,
-    "languages": [],
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "languages": [
+      {
+        "size": 41705,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 22135,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 11105,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
     "repositoryTopics": []
   },
   {
@@ -6391,18 +6518,18 @@
     "name": "theokratie",
     "description": "Eine kleine Sammlung theokratischer Projekte und ähnlicher spiritueller Ideen.",
     "url": "https://github.com/kreier/theokratie",
-    "homepageUrl": "",
+    "homepageUrl": "https://kreier.github.io/theokratie/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-06-29T20:29:12Z",
+    "updatedAt": "2026-12-27T15:56:25Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Zig"
     },
     "languages": [
       {
-        "size": 3040,
+        "size": 5838,
         "node": {
           "name": "Zig"
         }
@@ -6794,10 +6921,19 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-09-10T15:15:28Z",
+    "updatedAt": "2026-12-23T14:32:16Z",
     "stargazerCount": 0,
-    "primaryLanguage": null,
-    "languages": [],
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 7818,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
     "repositoryTopics": [
       {
         "name": "docker"
@@ -6844,10 +6980,25 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-09-22T10:18:41Z",
+    "updatedAt": "2026-12-23T11:12:31Z",
     "stargazerCount": 1,
-    "primaryLanguage": null,
-    "languages": [],
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 13013,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 3858,
+        "node": {
+          "name": "Shell"
+        }
+      }
+    ],
     "repositoryTopics": []
   },
   {
@@ -6912,19 +7063,19 @@
     },
     "languages": [
       {
-        "size": 114030,
+        "size": 172320,
         "node": {
           "name": "C++"
         }
       },
       {
-        "size": 222394,
+        "size": 265693,
         "node": {
           "name": "TypeScript"
         }
       },
       {
-        "size": 8840,
+        "size": 12071,
         "node": {
           "name": "Shell"
         }
@@ -7122,14 +7273,29 @@
     "name": "curator",
     "description": "Curator app or package in docker to manage sources of information.",
     "url": "https://github.com/kreier/curator",
-    "homepageUrl": null,
+    "homepageUrl": "https://kreier.github.io/curator/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-07T04:04:03Z",
+    "updatedAt": "2026-12-23T11:02:14Z",
     "stargazerCount": 0,
-    "primaryLanguage": null,
-    "languages": [],
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 754,
+        "node": {
+          "name": "Dockerfile"
+        }
+      },
+      {
+        "size": 62218,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
     "repositoryTopics": []
   },
   {
@@ -7159,7 +7325,7 @@
         }
       },
       {
-        "size": 145934,
+        "size": 109487,
         "node": {
           "name": "TypeScript"
         }
@@ -7181,14 +7347,14 @@
     "isArchived": false,
     "isFork": true,
     "isPrivate": false,
-    "updatedAt": "2026-11-11T09:12:31Z",
-    "stargazerCount": 12,
+    "updatedAt": "2026-12-29T14:01:52Z",
+    "stargazerCount": 13,
     "primaryLanguage": {
       "name": "Python"
     },
     "languages": [
       {
-        "size": 87828,
+        "size": 100043,
         "node": {
           "name": "Python"
         }
@@ -7264,11 +7430,11 @@
     "name": "micro-repl",
     "description": "A MicroPython IDE for Mobile, Desktop and the Web",
     "url": "https://github.com/kreier/micro-repl",
-    "homepageUrl": "https://kreier.github.io/micro-repl/",
+    "homepageUrl": "https://micro-repl.github.io/",
     "isArchived": false,
     "isFork": true,
     "isPrivate": false,
-    "updatedAt": "2026-11-24T21:57:31Z",
+    "updatedAt": "2026-12-21T09:14:16Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "Kotlin"
@@ -7281,7 +7447,7 @@
         }
       },
       {
-        "size": 393720,
+        "size": 400985,
         "node": {
           "name": "Kotlin"
         }
@@ -7293,7 +7459,7 @@
         }
       },
       {
-        "size": 1801,
+        "size": 3064,
         "node": {
           "name": "HTML"
         }
@@ -7367,10 +7533,19 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-18T01:29:46Z",
+    "updatedAt": "2026-12-23T10:55:55Z",
     "stargazerCount": 0,
-    "primaryLanguage": null,
-    "languages": [],
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 58456,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
     "repositoryTopics": []
   },
   {
@@ -7445,8 +7620,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-10-31T01:22:08Z",
-    "stargazerCount": 0,
+    "updatedAt": "2026-12-30T11:40:04Z",
+    "stargazerCount": 1,
     "primaryLanguage": {
       "name": "JavaScript"
     },
@@ -7540,7 +7715,7 @@
     },
     "languages": [
       {
-        "size": 93502,
+        "size": 105977,
         "node": {
           "name": "Python"
         }
@@ -7582,25 +7757,25 @@
     },
     "languages": [
       {
-        "size": 25521,
+        "size": 34525,
         "node": {
           "name": "CSS"
         }
       },
       {
-        "size": 39142,
+        "size": 45542,
         "node": {
           "name": "HTML"
         }
       },
       {
-        "size": 94286,
+        "size": 162146,
         "node": {
           "name": "JavaScript"
         }
       },
       {
-        "size": 10394,
+        "size": 15860,
         "node": {
           "name": "Python"
         }
@@ -7674,57 +7849,87 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-15T05:34:54Z",
+    "updatedAt": "2026-12-04T10:37:30Z",
     "stargazerCount": 1,
     "primaryLanguage": {
       "name": "TypeScript"
     },
     "languages": [
       {
-        "size": 181580,
+        "size": 306123,
         "node": {
           "name": "C++"
         }
       },
       {
-        "size": 496469,
+        "size": 845873,
         "node": {
           "name": "TypeScript"
         }
       },
       {
-        "size": 1835,
+        "size": 10565,
         "node": {
           "name": "JavaScript"
         }
       },
       {
-        "size": 6574,
+        "size": 7650,
         "node": {
           "name": "Python"
+        }
+      },
+      {
+        "size": 9252,
+        "node": {
+          "name": "C"
         }
       }
     ],
     "repositoryTopics": []
   },
   {
-    "name": "esp32-c5",
+    "name": "esp32c5",
     "description": "Projects with the dual-band 2.4G and 5G Wifi6 board single core RISC-V ESP32-C5",
-    "url": "https://github.com/kreier/esp32-c5",
-    "homepageUrl": "https://kreier.github.io/esp32-c5/",
+    "url": "https://github.com/kreier/esp32c5",
+    "homepageUrl": "https://kreier.github.io/esp32c5/",
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-27T16:42:44Z",
+    "updatedAt": "2026-12-11T10:39:10Z",
     "stargazerCount": 0,
     "primaryLanguage": {
       "name": "C++"
     },
     "languages": [
       {
-        "size": 638,
+        "size": 98904,
         "node": {
           "name": "C++"
+        }
+      },
+      {
+        "size": 3367,
+        "node": {
+          "name": "C"
+        }
+      },
+      {
+        "size": 51705,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 17700,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 9567,
+        "node": {
+          "name": "CSS"
         }
       }
     ],
@@ -7745,9 +7950,27 @@
     },
     "languages": [
       {
-        "size": 41142,
+        "size": 55698,
         "node": {
           "name": "C++"
+        }
+      },
+      {
+        "size": 397,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 10754,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 4281,
+        "node": {
+          "name": "CSS"
         }
       }
     ],
@@ -7935,8 +8158,8 @@
     "isArchived": false,
     "isFork": false,
     "isPrivate": false,
-    "updatedAt": "2026-11-27T14:52:25Z",
-    "stargazerCount": 0,
+    "updatedAt": "2026-12-21T21:02:20Z",
+    "stargazerCount": 1,
     "primaryLanguage": {
       "name": "HTML"
     },
@@ -8009,6 +8232,665 @@
         "size": 1645,
         "node": {
           "name": "Mojo"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "esp32c6",
+    "description": "Projects with the ESP32-C6 SuperMini in WIFI6, BLE 5.3, ZigBee and Thread/Matter.",
+    "url": "https://github.com/kreier/esp32c6",
+    "homepageUrl": "https://kreier.github.io/esp32c6/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-11T10:40:36Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "C++"
+    },
+    "languages": [
+      {
+        "size": 70327,
+        "node": {
+          "name": "C++"
+        }
+      },
+      {
+        "size": 2855,
+        "node": {
+          "name": "C"
+        }
+      },
+      {
+        "size": 48853,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 16424,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 9355,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "kreier-gc",
+    "description": "Landing page for my Google Cloud Platfrom GCP projects.",
+    "url": "https://github.com/kreier/kreier-gc",
+    "homepageUrl": "https://kreier.github.io/kreier-gc/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-12T08:56:47Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "languages": [
+      {
+        "size": 32543,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 5994,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 8338,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "status-mk",
+    "description": "Experimental e2-micro (2 vCPUs, 1 GB memory) at status-mk.web.app with status and boilerplate.",
+    "url": "https://github.com/kreier/status-mk",
+    "homepageUrl": "https://kreier.github.io/status-mk/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-11T08:10:53Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "languages": [
+      {
+        "size": 18070,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 14710,
+        "node": {
+          "name": "CSS"
+        }
+      },
+      {
+        "size": 20721,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 1556,
+        "node": {
+          "name": "Shell"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "esp32s2",
+    "description": "Projects with the ESP32-S2, mostly LilyGO T8 with ST7789 display - native USB, but no Bluetooth.",
+    "url": "https://github.com/kreier/esp32s2",
+    "homepageUrl": "https://kreier.github.io/esp32s2/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-08T15:43:53Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "C++"
+    },
+    "languages": [
+      {
+        "size": 1875,
+        "node": {
+          "name": "C++"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "googletrans-test",
+    "description": "Tests the python package googletrans-curl against the old py-googletrans implementation.",
+    "url": "https://github.com/kreier/googletrans-test",
+    "homepageUrl": "https://kreier.github.io/googletrans-test/",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "updatedAt": "2026-12-10T08:53:15Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 81571,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 1008,
+        "node": {
+          "name": "Dockerfile"
+        }
+      },
+      {
+        "size": 5084,
+        "node": {
+          "name": "Shell"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "photo-gc",
+    "description": "Manage my 100k+ photo collection in Google Drive with photo-gc.web.app on Firebase and Google Cloud.",
+    "url": "https://github.com/kreier/photo-gc",
+    "homepageUrl": "https://kreier.github.io/photo-gc/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-23T14:36:05Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "languages": [
+      {
+        "size": 9330,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 204576,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 48241,
+        "node": {
+          "name": "CSS"
+        }
+      },
+      {
+        "size": 861985,
+        "node": {
+          "name": "JavaScript"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "phumysolar",
+    "description": "Solar station in Phu My Hung since 2020.",
+    "url": "https://github.com/kreier/phumysolar",
+    "homepageUrl": "https://kreier.github.io/phumysolar/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-14T08:37:08Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "languages": [
+      {
+        "size": 21556,
+        "node": {
+          "name": "C++"
+        }
+      },
+      {
+        "size": 27312,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 13300,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 7017,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "fs",
+    "description": "A scripture and comment to discuss for a field service meeting. Multi-language.",
+    "url": "https://github.com/kreier/fs",
+    "homepageUrl": "https://kreier.github.io/fs/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-17T07:31:48Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "languages": [
+      {
+        "size": 21903,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 5950,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 9023,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "projects",
+    "description": "Overview of my various projects with a public statistics overview and managing backend.",
+    "url": "https://github.com/kreier/projects",
+    "homepageUrl": "https://kreier.github.io/projects/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-21T17:42:36Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "languages": [
+      {
+        "size": 145055,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 7918,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 23834,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 27516,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "synchronator",
+    "description": "Helper to syncronize several locations of documentation and data collection.",
+    "url": "https://github.com/kreier/synchronator",
+    "homepageUrl": "https://kreier.github.io/synchronator/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-21T05:43:01Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Mojo"
+    },
+    "languages": [
+      {
+        "size": 2049,
+        "node": {
+          "name": "Mojo"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "status-api",
+    "description": "Creates and monitors an api for my github projects.",
+    "url": "https://github.com/kreier/status-api",
+    "homepageUrl": "https://kreier.github.io/status-api/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-21T08:29:41Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 3812,
+        "node": {
+          "name": "Shell"
+        }
+      },
+      {
+        "size": 14461,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "prm",
+    "description": "Personal Relationship Management - using email, photos and social media.",
+    "url": "https://github.com/kreier/prm",
+    "homepageUrl": "https://kreier.github.io/prm/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-25T07:06:29Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 293,
+        "node": {
+          "name": "Shell"
+        }
+      },
+      {
+        "size": 289271,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 83839,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 20441,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 15924,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "monitor",
+    "description": "Check the status of projects with their API. Check emails daily. Create a monthly report and send it per email.",
+    "url": "https://github.com/kreier/monitor",
+    "homepageUrl": "https://kreier.github.io/monitor/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-27T09:11:49Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 996,
+        "node": {
+          "name": "Dockerfile"
+        }
+      },
+      {
+        "size": 15360,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 1690,
+        "node": {
+          "name": "HTML"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "photo-diff",
+    "description": "Compares the two indexes kreier/bilder and kreier/photo-gc of my photo library for consistency.",
+    "url": "https://github.com/kreier/photo-diff",
+    "homepageUrl": "https://kreier.github.io/photo-diff/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-28T04:02:10Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 14771,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 24283,
+        "node": {
+          "name": "Python"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "nas",
+    "description": "Static landing page for my Synology DS216+II when I'm not at home.",
+    "url": "https://github.com/kreier/nas",
+    "homepageUrl": "http://nas.hv.io.vn/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-28T08:59:39Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "CSS"
+    },
+    "languages": [
+      {
+        "size": 6087,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 8018,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "pnt-env",
+    "description": "Landing page for environmental sensors at our PNT in THD.",
+    "url": "https://github.com/kreier/pnt-env",
+    "homepageUrl": "https://kreier.github.io/pnt-env/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-31T07:10:11Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "languages": [
+      {
+        "size": 39438,
+        "node": {
+          "name": "JavaScript"
+        }
+      },
+      {
+        "size": 7695,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 9590,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "vn-core",
+    "description": "PWA to train Vietnamese vocabulary.",
+    "url": "https://github.com/kreier/vn-core",
+    "homepageUrl": "https://kreier.github.io/vn-core/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2026-12-31T05:51:31Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "languages": [
+      {
+        "size": 974,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 41052,
+        "node": {
+          "name": "Python"
+        }
+      },
+      {
+        "size": 146041,
+        "node": {
+          "name": "TypeScript"
+        }
+      },
+      {
+        "size": 2845,
+        "node": {
+          "name": "CSS"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "catalog",
+    "description": "A catalog of all repositories in my account with some statistics.",
+    "url": "https://github.com/flynn0/catalog",
+    "homepageUrl": "https://flynn0.github.io/catalog/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2027-01-01T03:06:11Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "languages": [
+      {
+        "size": 6184,
+        "node": {
+          "name": "HTML"
+        }
+      }
+    ],
+    "repositoryTopics": []
+  },
+  {
+    "name": "catalog",
+    "description": "A catalog of my repositories here and in other accounts with some statistics.",
+    "url": "https://github.com/kreier/catalog",
+    "homepageUrl": "https://kreier.github.io/catalog/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "updatedAt": "2027-01-01T05:25:08Z",
+    "stargazerCount": 0,
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "languages": [
+      {
+        "size": 24285,
+        "node": {
+          "name": "HTML"
+        }
+      },
+      {
+        "size": 50818,
+        "node": {
+          "name": "Python"
         }
       }
     ],
